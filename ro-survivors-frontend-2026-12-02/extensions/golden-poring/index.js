@@ -1,4 +1,4 @@
-// Golden Poring: a treasure monster added to every regular solo expedition,
+// Golden Mimic: a treasure monster added to every regular solo expedition,
 // one variant per stage tier. Settlement Base/Job EXP scales with the
 // monster's exp value; in-run gem EXP and HP/damage are wave-normalized by
 // the engine, so speed is what makes it feel like a treasure mob.
@@ -30,9 +30,9 @@ export const goldenPoring = {
   id: "golden-poring",
   apiVersion: 1,
   monsters: tiers.map(({ id, level, hp, speed, damage, exp }) => ({
-    id, sprite: "drops", name: "Golden Poring", level, hp, speed, damage, exp, radius: 16,
+    id, sprite: "mimic", name: "Golden Mimic", level, hp, speed, damage, exp, radius: 20,
   })),
-  translations: { "zh-TW": { "Golden Poring": "黃金波利" } },
+  translations: { "zh-TW": { "Golden Mimic": "黃金寶箱怪" } },
   gearSources: Object.fromEntries(tiers.map(tier => [tier.id, tier.source])),
   gearExtras: Object.fromEntries(tiers.map(tier => [tier.id, [tier.extra]])),
   soloWaves: tiers.flatMap(tier => tier.stages.map(stage => ({ stage, wave: 0, monster: tier.id }))),
