@@ -5,22 +5,22 @@
 // Disable with ?nomod=golden-poring.
 const tiers = [
   {
-    id: "golden_poring_t1", level: 8, hp: 300, speed: 110, damage: 5, exp: 15,
+    id: "golden_poring_t1", level: 8, hp: 300, speed: 110, damage: 5, exp: 150,
     source: "poring", extra: { id: 2504, rate: 2000 },
     stages: ["prontera", "sewer", "sunken"],
   },
   {
-    id: "golden_poring_t2", level: 30, hp: 2500, speed: 120, damage: 15, exp: 80,
+    id: "golden_poring_t2", level: 30, hp: 2500, speed: 120, damage: 15, exp: 800,
     source: "sohee", extra: { id: 2504, rate: 2000 },
     stages: ["byalan", "payon", "payon_cave", "prt_castle"],
   },
   {
-    id: "golden_poring_t3", level: 52, hp: 8000, speed: 130, damage: 35, exp: 200,
+    id: "golden_poring_t3", level: 52, hp: 8000, speed: 130, damage: 35, exp: 2000,
     source: "skel_soldier", extra: { id: 2504, rate: 2000 },
     stages: ["geffen", "goblin_camp", "goblin_throne", "pyramid", "orc_village", "labyrinth", "glast_heim"],
   },
   {
-    id: "golden_poring_t4", level: 80, hp: 25000, speed: 140, damage: 70, exp: 500,
+    id: "golden_poring_t4", level: 80, hp: 25000, speed: 140, damage: 70, exp: 5000,
     source: "punk", extra: { id: 2504, rate: 2000 },
     stages: ["geffen_dungeon", "clock_tower", "biolab_b1", "gl_knt01", "gl_prison1", "in_sphinx5", "tur_dun01", "ice_dun03"],
   },
